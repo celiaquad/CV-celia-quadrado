@@ -63,3 +63,13 @@ par exemple avec ffmpeg :
     ffmpeg -i cyanotypes.jpg -vf scale=800:-1 -quality 75 cyanotypes-800.webp
     ffmpeg -i cyanotypes.jpg -vf scale=1200:-1 -quality 75 cyanotypes-1200.webp
     ffmpeg -i cyanotypes.jpg -vf scale=1600:-1 -quality 75 cyanotypes-1600.webp
+
+## CV en PDF : deux versions
+
+`source/CV Celia Quadrado (impression PDF).html` contient les deux versions du CV papier :
+
+- version **médiation** (musées, centres d'art, festivals) : ouvrir le fichier tel quel, ou avec `?v=mediation` ;
+- version **photographie** (studios) : ouvrir le fichier avec `?v=photo` à la fin de l'adresse.
+
+Dans le navigateur : Imprimer → Enregistrer au format PDF, marges « Aucune », arrière-plans activés.
+Le numéro de téléphone figure uniquement sur ces PDF, pas sur le site public.

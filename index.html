@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Célia Quadrado — CV · Photographe, Master Cinéma Audiovisuel Lyon 2</title>
-  <meta name="description" content="Célia Quadrado, photographe et étudiante en Master 2 Cinéma Audiovisuel (Lyon 2). Photographie argentique et expérimentale, cyanotype, projet Rémanences. Disponible pour un stage à Lyon.">
+  <meta name="description" content="Célia Quadrado, photographe et étudiante en Master 2 Cinéma Audiovisuel (Lyon 2). Photographie argentique et expérimentale, cyanotype, séries Rémanence et Vestiges. Disponible pour un stage à Lyon.">
   <meta name="author" content="Célia Quadrado">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f4f1ec">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Célia Quadrado">
   <meta property="og:title" content="Célia Quadrado — CV · Photographe">
-  <meta property="og:description" content="Photographe et étudiante en Master 2 Cinéma Audiovisuel (Lyon 2). Photographie argentique et expérimentale, cyanotype, projet Rémanences. Disponible pour un stage à Lyon.">
+  <meta property="og:description" content="Photographe et étudiante en Master 2 Cinéma Audiovisuel (Lyon 2). Photographie argentique et expérimentale, cyanotype, séries Rémanence et Vestiges. Disponible pour un stage à Lyon.">
   <meta property="og:url" content="https://cv.quadrado.fr/">
   <meta property="og:image" content="https://cv.quadrado.fr/images/cyanotypes.jpg">
   <meta property="og:image:width" content="1600">
@@ -173,11 +173,13 @@
     .panel--green .label { color: var(--green-dark); }
     .panel .label { margin-bottom: 22px; }
     .stack { display: flex; flex-direction: column; gap: 14px; }
-    .meters { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 20px; }
-    .meter__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 10px; font-size: 18px; }
-    .meter__value { font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; color: var(--terra-dark); }
-    .meter__bar { height: 6px; border-radius: 999px; background: #d8d2c6; overflow: hidden; }
-    .meter__bar span { display: block; height: 100%; width: var(--level); border-radius: 999px; background: var(--terra); }
+    .skill-list { margin: 0; display: flex; flex-direction: column; gap: 18px; }
+    .skill-list dt { font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--terra-dark); margin-bottom: 5px; }
+    .skill-list dd { margin: 0; font-size: 17px; line-height: 1.5; color: var(--ink-2); }
+
+    .group-title { display: flex; align-items: center; gap: 9px; margin: 0 0 14px; }
+    .group-title .dot { width: 6px; height: 6px; }
+    .timeline--group { margin-bottom: clamp(32px, 5vh, 56px); }
     .panel__big { font-family: var(--serif); font-size: clamp(22px, 2.4vw, 30px); line-height: 1.25; }
     .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 9px; }
     .tags li { border: 1px solid var(--line-2); border-radius: 999px; padding: 9px 17px; font-size: 15px; }
@@ -239,7 +241,7 @@
 
     <section id="accueil" class="page" aria-label="Présentation">
       <div class="hero reveal">
-        <p class="label status"><span class="dot" aria-hidden="true"></span>Disponible pour un stage — Lyon</p>
+        <p class="label status"><span class="dot" aria-hidden="true"></span>Disponible pour un stage à partir de février 2027 — Lyon</p>
         <h1>Célia<br><em>Quadrado</em></h1>
         <div class="hero__row">
           <p class="hero__lead">Étudiante en Master 2 Cinéma Audiovisuel, parcours Études et Créations Photographiques, Université Lumière Lyon 2.<br>Photographie numérique, argentique et expérimentale.</p>
@@ -271,8 +273,8 @@
           <p class="about__quote">Travail autour de la mémoire, de la fragilité des images et des images d’archives.</p>
         </div>
         <div class="about__text">
-          <p>Créativité artistique, capacité d’adaptation, dynamique, volontaire, sérieuse.</p>
-          <p>Capacités d’animation, d’encadrement, de transmission.</p>
+          <p>Photographe et médiatrice, je transmets les procédés anciens (cyanotype, anthotype, photogramme) lors d’ateliers.</p>
+          <p>Capacités d’animation, d’encadrement et de transmission, acquises en ateliers de médiation et comme animatrice BAFA.</p>
         </div>
       </div>
 
@@ -284,12 +286,12 @@
         </div>
         <div class="card card--green">
           <p class="label label--sm">Recherche</p>
-          <p class="card__title">Stages et missions photo</p>
-          <p class="card__text">Médiation et production d’images</p>
+          <p class="card__title">Stage de 2 à 6 mois</p>
+          <p class="card__text">À partir de février 2027 — médiation culturelle, photographie et production d’images</p>
         </div>
         <a class="card card--link" href="https://portfolio.quadrado.fr/" target="_blank" rel="noopener">
           <span class="label label--sm">Travaux</span>
-          <span class="card__title">Rémanences</span>
+          <span class="card__title">Rémanence · Vestiges</span>
           <span class="card__text">Voir le portfolio <span aria-hidden="true">↗</span></span>
         </a>
       </div>
@@ -299,23 +301,32 @@
       <div class="section-head">
         <p class="label">01 / Expériences</p>
         <h2 class="section-title" id="titre-experiences">Expériences <em>professionnelles</em></h2>
-        <p class="label label--sm legend">
-          <span><span class="dot" aria-hidden="true"></span>Photographie &amp; médiation</span>
-          <span><span class="dot dot--other" aria-hidden="true"></span>Autres expériences</span>
-        </p>
       </div>
+
+      <h3 class="label group-title"><span class="dot" aria-hidden="true"></span>Médiation &amp; animation</h3>
+      <ol class="timeline timeline--group">
+        <li><p class="timeline__date">Octobre 2026</p><p class="timeline__text">Fête de la science, Lyon : coanimation en binôme d’un atelier de cyanotype tout public. Vues anciennes de Lyon (Archives municipales) imprimées en négatif sur transparent : chaque participant réalise son propre tirage</p></li>
+        <li><p class="timeline__date">Août 2026</p><p class="timeline__text">Accompagnatrice Voyages Adaptés : accompagnement de personnes en situation de handicap en séjour de vacances</p></li>
+        <li><p class="timeline__date">Avril 2026</p><p class="timeline__text">Médiatrice lors d’une résidence sur les techniques anciennes de la photographie, Varagnes : coanimation d’ateliers de cyanotype, d’anthotype et de photogramme ; organisation de la restitution finale</p></li>
+        <li><p class="timeline__date">Juillet 2020 – 2022</p><p class="timeline__text">Animatrice BAFA en centre de loisirs (enfants de 4 à 12 ans, MJC Loisirs au Village, Saint-Médard-en-Forez) et en colonie (4 à 18 ans, La Ligue de l’enseignement)</p></li>
+      </ol>
+
+      <h3 class="label group-title"><span class="dot" aria-hidden="true"></span>Photographie &amp; expositions</h3>
+      <ol class="timeline timeline--group">
+        <li><p class="timeline__date">Décembre 2026</p><p class="timeline__text">Séance photo bénévole pour un particulier : portraits professionnels (CV, LinkedIn) et photos en situation, retouche comprise</p></li>
+        <li><p class="timeline__date">Depuis avril 2026</p><p class="timeline__text">Création de ma micro-entreprise, Célia Quadrado Photographie : photographie et ateliers de médiation autour des procédés anciens</p></li>
+        <li><p class="timeline__date">Mars – Mai 2026</p><p class="timeline__text">Exposition de Rémanence (cyanotype) aux Archives municipales de Lyon, exposition En Corps réalisée avec les étudiants de l’Université Lumière Lyon 2</p></li>
+        <li><p class="timeline__date">Septembre – Décembre 2025</p><p class="timeline__text">Création d’une œuvre restituée au Musée d’art contemporain de Lyon, projet MACSUP (9<sup>e</sup> édition)</p></li>
+        <li><p class="timeline__date">Septembre – Décembre 2025</p><p class="timeline__text">Exposition collective Images de ville aux Archives municipales de Lyon, avec les étudiants de l’Université Lumière Lyon 2</p></li>
+        <li><p class="timeline__date">Novembre 2023</p><p class="timeline__text">Workshop de photographie expérimentale avec l’artiste Laurence Aëgerter, Esad Saint-Étienne</p></li>
+        <li><p class="timeline__date">Septembre 2023</p><p class="timeline__text">Photographe bénévole pour le trail de Saint-Médard-en-Forez</p></li>
+        <li><p class="timeline__date">Avril 2023</p><p class="timeline__text">Stage d’une semaine au magasin Les photos d’Aurélien : vente, conseil aux clients pour l’impression de leurs photographies, assistance lors d’un cours de photographie</p></li>
+      </ol>
+
+      <h3 class="label group-title"><span class="dot dot--other" aria-hidden="true"></span>Communication &amp; autres</h3>
       <ol class="timeline">
-        <li><p class="timeline__date"><span class="dot dot--other" aria-hidden="true"></span>Août 2026</p><p class="timeline__text">Accompagnatrice Voyages Adaptés — accompagnatrice de personnes en situation de handicap en vacances</p></li>
-        <li><p class="timeline__date"><span class="dot" aria-hidden="true"></span>Avril 2026</p><p class="timeline__text">Médiatrice lors d’une résidence sur les techniques anciennes de la photographie, Varagnes</p></li>
-        <li><p class="timeline__date"><span class="dot" aria-hidden="true"></span>Mars – Mai 2026</p><p class="timeline__text">Participation à l’exposition en Corps, collaboration entre les étudiants de l’Université Lumière Lyon 2 et les archives municipales de Lyon</p></li>
-        <li><p class="timeline__date"><span class="dot" aria-hidden="true"></span>Septembre – Décembre 2025</p><p class="timeline__text">Participation au projet MACSUP neuvième édition, en collaboration avec le Musée d’art contemporain de Lyon</p></li>
-        <li><p class="timeline__date"><span class="dot" aria-hidden="true"></span>Septembre – Décembre 2025</p><p class="timeline__text">Participation à l’exposition Images de ville, collaboration entre les étudiants de l’Université Lumière Lyon 2 et les archives municipales de Lyon</p></li>
-        <li><p class="timeline__date"><span class="dot dot--other" aria-hidden="true"></span>Juin – Juillet – Août 2022 à 2025</p><p class="timeline__text">Travail d’été en intérim (salaison, caisse…)</p></li>
-        <li><p class="timeline__date"><span class="dot dot--other" aria-hidden="true"></span>2024</p><p class="timeline__text">Gestion de la communication et de la mise en avant du club de basket de Saint-Médard en Forez</p></li>
-        <li><p class="timeline__date"><span class="dot" aria-hidden="true"></span>Novembre 2023</p><p class="timeline__text">Workshop réalisé dans le cadre d’un cours de photographie expérimentale, à l’Esad Saint-Étienne, en compagnie de Laurence Aëgerter</p></li>
-        <li><p class="timeline__date"><span class="dot" aria-hidden="true"></span>Septembre 2023</p><p class="timeline__text">Photographe bénévole pour le trail de Saint-Médard en Forez</p></li>
-        <li><p class="timeline__date"><span class="dot" aria-hidden="true"></span>Avril 2023</p><p class="timeline__text">Stage, d’une semaine, magasin Les photos d’Aurélien. Vente, accompagnement des clients dans le processus d’impression de leur photographie, accompagnement d’un cours de photographie, rencontre avec des artistes, photographes</p></li>
-        <li><p class="timeline__date"><span class="dot dot--other" aria-hidden="true"></span>Juillet 2020 – 2021 – 2022</p><p class="timeline__text">Animatrice BAFA en centre de loisirs pour enfants de 4 à 12 ans. MJC Loisirs au Village St Médard en Forez. Animatrice en colonie pour enfants de 4 à 18 ans, La ligue de l’enseignement</p></li>
+        <li><p class="timeline__date">2024</p><p class="timeline__text">Gestion de la communication du club de basket de Saint-Médard-en-Forez</p></li>
+        <li><p class="timeline__date">Étés 2022 – 2025</p><p class="timeline__text">Emplois saisonniers en intérim (salaison, caisse)</p></li>
       </ol>
 
       <div class="section-head">
@@ -323,7 +334,8 @@
         <h2 class="section-title" id="formation"><em class="em--green">Formation</em></h2>
       </div>
       <ol class="timeline timeline--green">
-        <li><p class="timeline__date">2025 – 2027</p><p class="timeline__text">Master 2 cinéma audiovisuel, parcours Études et Créations Photographiques, Université Lumière Lyon 2 — en cours</p></li>
+        <li><p class="timeline__date">2025 – 2027</p><p class="timeline__text">Master Cinéma et audiovisuel (M1–M2), parcours Études et Créations Photographiques, Université Lumière Lyon 2 — en cours</p></li>
+        <li><p class="timeline__date">Depuis septembre 2026</p><p class="timeline__text">Cours de médiation suivis en candidate libre, parcours Métiers de l’exploitation, de la médiation et de l’éducation à l’image (MEME), Université Lumière Lyon 2</p></li>
         <li><p class="timeline__date">2021 – 2024</p><p class="timeline__text">Obtention d’une licence arts plastiques, Université Jean Monnet Saint-Étienne, options photographie, art numérique, photographie expérimentale, photographie argentique, cinéma italien…</p></li>
         <li><p class="timeline__date">2021</p><p class="timeline__text">Obtention du baccalauréat général, option Science de l’ingénieur, physique chimie, Lycée des Horizons Chazelles-sur-Lyon</p></li>
         <li><p class="timeline__date">2021</p><p class="timeline__text">Obtention du BAFA</p></li>
@@ -338,13 +350,14 @@
       <div class="skills">
         <div class="panel">
           <h3 class="label label--sm">Savoir-faire</h3>
-          <ul class="meters">
-            <li><div class="meter__head"><span>Photographie</span><span class="meter__value">90%</span></div><div class="meter__bar" aria-hidden="true"><span style="--level: 90%"></span></div></li>
-            <li><div class="meter__head"><span>Développement argentique</span><span class="meter__value">85%</span></div><div class="meter__bar" aria-hidden="true"><span style="--level: 85%"></span></div></li>
-            <li><div class="meter__head"><span>Suite Adobe</span><span class="meter__value">75%</span></div><div class="meter__bar" aria-hidden="true"><span style="--level: 75%"></span></div></li>
-            <li><div class="meter__head"><span>Analyser et théoriser</span><span class="meter__value">80%</span></div><div class="meter__bar" aria-hidden="true"><span style="--level: 80%"></span></div></li>
-            <li><div class="meter__head"><span>Anglais</span><span class="meter__value">65%</span></div><div class="meter__bar" aria-hidden="true"><span style="--level: 65%"></span></div></li>
-          </ul>
+          <dl class="skill-list">
+            <div><dt>Techniques</dt><dd>Prise de vue numérique et argentique, développement et tirage argentique, cyanotype, anthotype, photogramme, tirage au charbon</dd></div>
+            <div><dt>Studio &amp; retouche</dt><dd>Prise de vue en studio au flash (formation en licence), flash cobra ; retouche de chaque image sous Photoshop et Lightroom</dd></div>
+            <div><dt>Médiation</dt><dd>Conception et animation d’ateliers, encadrement de groupes (enfants, adultes, public en situation de handicap)</dd></div>
+            <div><dt>Logiciels</dt><dd>Suite Adobe : Photoshop, Lightroom, Premiere Pro ; Pack Office, Canva</dd></div>
+            <div><dt>Analyse</dt><dd>Analyse et théorie de l’image, travail sur les images d’archives</dd></div>
+            <div><dt>Langues</dt><dd>Anglais : niveau intermédiaire (B1)</dd></div>
+          </dl>
         </div>
         <div class="stack">
           <div class="panel panel--green">
@@ -369,7 +382,7 @@
       <ul class="contact-list">
         <li><a href="mailto:quadradocelia@gmail.com"><span class="label label--sm">Email</span><span>quadradocelia@gmail.com</span></a></li>
         <li><a href="https://www.instagram.com/remanen_ce/" target="_blank" rel="noopener"><span class="label label--sm">Instagram</span><span>@remanen_ce <span aria-hidden="true">↗</span></span></a></li>
-        <li><a href="https://portfolio.quadrado.fr/" target="_blank" rel="noopener"><span class="label label--sm">Portfolio</span><span>Rémanences <span aria-hidden="true">↗</span></span></a></li>
+        <li><a href="https://portfolio.quadrado.fr/" target="_blank" rel="noopener"><span class="label label--sm">Portfolio</span><span>portfolio.quadrado.fr <span aria-hidden="true">↗</span></span></a></li>
       </ul>
     </section>
   </main>
